@@ -1,2 +1,7 @@
-# brightsign-signage-venue-releases
-BrightSign 配信ツール 式場用のインストーラ配布置き場(自動更新用)
+# BrightSign 配信ツール 式場用 — 配布置き場
+
+このリポジトリは、BrightSign 配信ツール(式場用)のインストーラを置くための場所です。
+ソースコードは含まれません。
+
+- 各リリースの Assets にある `bs-signage-venue-setup-x.y.z.exe` がインストーラです
+- インストール済みのアプリは、ここを自動で確認して新しい版に更新されます
